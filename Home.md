@@ -12,4 +12,4 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 - [Lists](https://github.com/Bananainsane/StudieTeknik/wiki/Lists)
 - [Paragraphs](https://github.com/Bananainsane/StudieTeknik/wiki/Paragraphs)
 
-[My board](https://github.com/users/no-tec-cit/projects/10)
+[My board](https://github.com/users/Bananainsane/projects/2)
