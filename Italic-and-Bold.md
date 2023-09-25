@@ -1,1 +1,1 @@
-![Italic and Bold](https://user-images.githubusercontent.com/77291727/183287324-9b14457c-8d8c-4d9a-b129-a68bf5f838da.png)
+![Italic and Bold](https://github.com/Bananainsane/StudieTeknik/blob/630cb6f1133f462c2f105a2961c6b8412bbc3b9c/Upload/Italics-and-Bold.png)
