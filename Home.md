@@ -1,6 +1,6 @@
 # Studieteknik
 
-[Se målpind](https://github.com/Bananainsane/StudieTeknik/M%C3%A5lpinde)
+[Se målpind](https://github.com/Bananainsane/StudieTeknik/wiki/M%C3%A5lpinde)
 
 Markdown: [Tutorial](https://www.markdowntutorial.com)
 
