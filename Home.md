@@ -8,7 +8,7 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 - [Headers](https://github.com/Bananainsane/StudieTeknik/wiki/Headers)
 - [Links](https://github.com/Bananainsane/StudieTeknik/wiki/Links)
 - [Images](https://github.com/Bananainsane/StudieTeknik/wiki/Images)
-- [Blockquotes](https://github.com/Bananainsane/StudieTeknik/wiki/Blockquotes)
+- [Blockquotes](https://github.com/Bananainsane/StudieTeknik/blob/main/Upload/Blockquotes.png)
 - [Lists](https://github.com/Bananainsane/StudieTeknik/wiki/Lists)
 - [Paragraphs](https://github.com/Bananainsane/StudieTeknik/wiki/Paragraphs)
 
