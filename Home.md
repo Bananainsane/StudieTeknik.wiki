@@ -16,4 +16,8 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 
 SoftwareUdviklingsModeller: 
 
-- 
+- 1. I dette scenario kunne man argumentere for, at en vandfaldsmodel kunne være passende, da projektets omfang er lille, og der er kun én udvikler involveret. Dette kan gøre det lettere at styre projektet, og ændringer i kravene vil sandsynligvis ikke forekomme så ofte. Dog, agile metoder kunne også anvendes for at tilpasse sig eventuelle ændringer hurtigt, selv med en enkelt udvikler.
+
+- 2. I dette tilfælde ville en agil tilgang være mest passende. Spiludvikling involverer ofte mange ukendte faktorer og kræver løbende feedback fra testere og endelige brugere for at sikre, at spillet udvikler sig i den rigtige retning. Agile metoder ville tillade teamet at tilpasse sig ændringer og forbedringer løbende.
+
+- 3. Selvom firmaet afgør designet og forventer, at brugerne lærer at bruge appen via vejledninger, ville en agil tilgang stadig være fordelagtig. Den agile metode ville tillade hurtige iterationer og tilpasninger baseret på brugerfeedback og faktiske brugsdata, hvilket kunne forbedre appens brugervenlighed og funktionalitet over tid, selvom det grundlæggende design forbliver det samme.
