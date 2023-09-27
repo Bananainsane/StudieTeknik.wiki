@@ -13,3 +13,7 @@ Markdown: [Tutorial](https://www.markdowntutorial.com)
 - [Paragraphs](https://github.com/Bananainsane/StudieTeknik/wiki/Paragraphs)
 
 [My board](https://github.com/users/Bananainsane/projects/2)
+
+SoftwareUdviklingsModeller: 
+
+- 
