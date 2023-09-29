@@ -30,9 +30,9 @@ Use Case:
 
 
 Wireframe:
-![](https://github.com/Bananainsane/StudieTeknik/blob/630cb6f1133f462c2f105a2961c6b8412bbc3b9c/Upload/Images.png)
+![](https://github.com/Bananainsane/StudieTeknik/blob/f115c056c3ddb67bf219e4a36e450fc07b8a0395/Upload/271091223-5a249fe5-3180-40cf-b557-409a7a4d39e4.png)
 
 
 mockup:
-![](https://github.com/Bananainsane/StudieTeknik/blob/630cb6f1133f462c2f105a2961c6b8412bbc3b9c/Upload/Images.png)
+![](https://github.com/Bananainsane/StudieTeknik/blob/f115c056c3ddb67bf219e4a36e450fc07b8a0395/Upload/271091351-1d018a65-a3ac-440e-91bd-6e4e0436354c.png)
 
