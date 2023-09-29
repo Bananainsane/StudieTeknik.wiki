@@ -25,7 +25,7 @@ SoftwareUdviklingsModeller:
 - Selvom firmaet afgør designet og forventer, at brugerne lærer at bruge appen via vejledninger, ville en agil tilgang stadig være fordelagtig. Den agile metode ville tillade hurtige iterationer og tilpasninger baseret på brugerfeedback og faktiske brugsdata, hvilket kunne forbedre appens brugervenlighed og funktionalitet over tid, selvom det grundlæggende design forbliver det samme.
 
 
-Use case:
+
 
 Wireframe:
 
