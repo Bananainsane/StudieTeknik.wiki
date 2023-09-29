@@ -26,7 +26,7 @@ SoftwareUdviklingsModeller:
 
 
 Use Case:
-![](https://github.com/Bananainsane/StudieTeknik/blob/630cb6f1133f462c2f105a2961c6b8412bbc3b9c/Upload/2.png)
+![](https://github.com/Bananainsane/StudieTeknik/blob/f115c056c3ddb67bf219e4a36e450fc07b8a0395/Upload/2.png)
 
 
 Wireframe:
